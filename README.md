@@ -5,6 +5,9 @@
 ![Export](https://img.shields.io/badge/Export-MP4%20%7C%20WebM%20%7C%20GIF-f97316)
 ![Offline Ready](https://img.shields.io/badge/Air--Gapped-Offline%20Vector%20Map%20Included-a855f7)
 ![Author](https://img.shields.io/badge/Author-Bruno%20Bordas-38bdf8)
+[![Live App](https://img.shields.io/badge/Live%20App-Launch%20in%20Browser-22c55e?logo=githubpages&logoColor=white)](https://mrnonoss.github.io/KML-KMZ-Visualizer/dist/kmz-visualizer.html)
+
+> **🌐 Launch Directly in Your Browser (GitHub Pages):** **[https://mrnonoss.github.io/KML-KMZ-Visualizer/dist/kmz-visualizer.html](https://mrnonoss.github.io/KML-KMZ-Visualizer/dist/kmz-visualizer.html)**
 
 ![KML / KMZ Timeline Visualizer Interface](media/kmz_visualize.png)
 
@@ -59,13 +62,19 @@ Switch between three purpose-built base maps in **⚙ Options**:
 
 ## 🚀 Quick Start
 
-### Option A: Single-File Portable file*
-For maximum portability across Windows, macOS, and Linux (including locked-down workstations):
+### Option A: Launch Directly Online (GitHub Pages)
+Open the hosted application straight from your browser with zero download or setup:
+- **[https://mrnonoss.github.io/KML-KMZ-Visualizer/dist/kmz-visualizer.html](https://mrnonoss.github.io/KML-KMZ-Visualizer/dist/kmz-visualizer.html)**
+
+*(All `.kml`/`.kmz` parsing, playback, and video/GIF rendering still runs 100% locally in your browser—no data ever leaves your machine.)*
+
+### Option B: Single-File Portable Offline File
+For maximum portability across Windows, macOS, and Linux (including air-gapped or locked-down workstations):
 1. Copy the single self-contained file **[dist/kmz-visualizer.html](dist/kmz-visualizer.html)** to any machine.
 2. Double-click **`kmz-visualizer.html`** to open it in any modern browser.
 3. Click **📂 Load KML / KMZ** (or drag and drop a file onto the map).
 
-### Option B: Run from Modular Source
+### Option C: Run from Modular Source
 Open **[index.html](index.html)** directly in your browser, or serve the folder over a local HTTP server:
 ```bash
 npx serve -l 8080
